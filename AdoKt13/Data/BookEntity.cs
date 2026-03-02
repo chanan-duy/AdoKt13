@@ -18,10 +18,6 @@ public class BookEntity
 	[Column("title")]
 	public string Title { get; set; } = string.Empty;
 
-	[StringLength(20)]
-	[Column("isbn")]
-	public string? Isbn { get; set; }
-
 	[Column("publication_year")]
 	public int? PublicationYear { get; set; }
 

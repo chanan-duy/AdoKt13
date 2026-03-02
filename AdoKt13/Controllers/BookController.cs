@@ -27,7 +27,6 @@ public class BookController : ControllerBase
 			{
 				Id = b.Id,
 				Title = b.Title,
-				Isbn = b.Isbn,
 				PublicationYear = b.PublicationYear,
 				FkAuthorId = b.FkAuthorId,
 				AuthorName = b.Author != null ? b.Author.Name : null,
@@ -50,7 +49,6 @@ public class BookController : ControllerBase
 			{
 				Id = b.Id,
 				Title = b.Title,
-				Isbn = b.Isbn,
 				PublicationYear = b.PublicationYear,
 				FkAuthorId = b.FkAuthorId,
 				AuthorName = b.Author != null ? b.Author.Name : null,
@@ -79,7 +77,6 @@ public class BookController : ControllerBase
 		var book = new BookEntity
 		{
 			Title = bookDto.Title,
-			Isbn = bookDto.Isbn,
 			PublicationYear = bookDto.PublicationYear,
 			FkAuthorId = bookDto.FkAuthorId,
 		};
@@ -95,7 +92,6 @@ public class BookController : ControllerBase
 			{
 				Id = b.Id,
 				Title = b.Title,
-				Isbn = b.Isbn,
 				PublicationYear = b.PublicationYear,
 				FkAuthorId = b.FkAuthorId,
 				AuthorName = b.Author != null ? b.Author.Name : null,
@@ -125,7 +121,6 @@ public class BookController : ControllerBase
 		}
 
 		book.Title = bookDto.Title;
-		book.Isbn = bookDto.Isbn;
 		book.PublicationYear = bookDto.PublicationYear;
 		book.FkAuthorId = bookDto.FkAuthorId;
 

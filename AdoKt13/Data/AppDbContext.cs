@@ -20,9 +20,5 @@ public class AppDbContext : DbContext
 			.WithOne(b => b.Author)
 			.HasForeignKey(b => b.FkAuthorId)
 			.OnDelete(DeleteBehavior.Cascade);
-
-		modelBuilder.Entity<BookEntity>()
-			.HasIndex(b => b.Isbn)
-			.IsUnique();
 	}
 }
