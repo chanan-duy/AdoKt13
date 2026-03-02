@@ -50,11 +50,6 @@ namespace AdoKt13.Migrations
                         .HasColumnType("INTEGER")
                         .HasColumnName("fk_author_id");
 
-                    b.Property<string>("Isbn")
-                        .HasMaxLength(20)
-                        .HasColumnType("TEXT")
-                        .HasColumnName("isbn");
-
                     b.Property<int?>("PublicationYear")
                         .HasColumnType("INTEGER")
                         .HasColumnName("publication_year");
@@ -68,9 +63,6 @@ namespace AdoKt13.Migrations
                     b.HasKey("Id");
 
                     b.HasIndex("FkAuthorId");
-
-                    b.HasIndex("Isbn")
-                        .IsUnique();
 
                     b.ToTable("books");
                 });
